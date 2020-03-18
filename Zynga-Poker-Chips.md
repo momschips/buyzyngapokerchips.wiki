@@ -1,0 +1,3 @@
+Welcome to the Zynga Poker Chips wiki!
+
+Players in online Facebook Poker social games such as Zynga Poker can buy zynga poker chips at competitive prices that allow them to buy in to the more exciting high roller tables. Looking for information related to how and where to buy zynga poker chips for sale cheaply online? You've come to the right place. Take a minute to browse our online wikis and archives about zynga chips, how to get free zynga poker chips and how to improve play and strategy at the tables in order to win more chips.
